@@ -1,0 +1,1 @@
+print(id(x),id(y),id(z))
