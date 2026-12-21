@@ -1,0 +1,1 @@
+# can you vhange the vvalues an inside a list which is contained in set S = {8,7,12,"harry",[1,2]}
